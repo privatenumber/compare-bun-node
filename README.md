@@ -19,7 +19,7 @@ For more details, refer to the Actions tab.
 
 Bun is a rapidly maturing project and offers excellent opportunities for contributions. If you would like to help improve any aspect of Bun, please visit the [Bun repository](https://github.com/oven-sh/bun).
 
-_Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v26.13.1<!-- lastUpdated:end -->._
+_Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v26.13.1<!-- lastUpdated:end -->._
 
 ## [Node.js APIs](https://nodejs.org/api/) compared
 <!-- builtins:start -->
@@ -454,8 +454,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
 
 ```js
 [Object: null prototype] {
-    FakeSocket: <ref *2> class Socket extends Duplex {},
-    OutgoingMessage: <ref *3> ƒ OutgoingMessage(length: 1) {},
+    OutgoingMessage: <ref *2> ƒ OutgoingMessage(length: 1) {},
     default: {
         kHighWaterMark: Symbol(kHighWaterMark),
         kUniqueHeaders: Symbol(kUniqueHeaders),
@@ -463,11 +462,10 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         kErrored: Symbol(errored),
         kSocket: Symbol(kSocket),
         kRejectNonStandardBodyWrites: Symbol(kRejectNonStandardBodyWrites),
-        parseUniqueHeadersOption: <ref *5> ƒ parseUniqueHeadersOption(length: 1) {},
-        validateHeaderName: <ref *6> ƒ validateHeaderName(length: 2) {},
-        validateHeaderValue: <ref *7> ƒ validateHeaderValue(length: 2) {},
-        OutgoingMessage: [Circular: *3],
-        FakeSocket: [Circular: *2]
+        parseUniqueHeadersOption: <ref *4> ƒ parseUniqueHeadersOption(length: 1) {},
+        validateHeaderName: <ref *5> ƒ validateHeaderName(length: 2) {},
+        validateHeaderValue: <ref *6> ƒ validateHeaderValue(length: 2) {},
+        OutgoingMessage: [Circular: *2]
     },
     kErrored: Symbol(errored),
     kHighWaterMark: Symbol(kHighWaterMark),
@@ -475,9 +473,9 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     kRejectNonStandardBodyWrites: Symbol(kRejectNonStandardBodyWrites),
     kSocket: Symbol(kSocket),
     kUniqueHeaders: Symbol(kUniqueHeaders),
-    parseUniqueHeadersOption: [Circular: *5],
-    validateHeaderName: [Circular: *6],
-    validateHeaderValue: [Circular: *7]
+    parseUniqueHeadersOption: [Circular: *4],
+    validateHeaderName: [Circular: *5],
+    validateHeaderValue: [Circular: *6]
 }
 ```
 
@@ -585,12 +583,20 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
 [Object: null prototype] {
     Server: <ref *2> ƒ Server(length: 2) {},
     ServerResponse: <ref *3> ƒ ServerResponse(length: 2) {},
+    _connectionListener: <ref *4> ƒ connectionListener(length: 1) {},
     default: {
         Server: [Circular: *2],
         ServerResponse: [Circular: *3],
+        setupConnectionsTracking: <ref *6> ƒ setupConnectionsTracking(length: 0) {},
+        storeHTTPOptions: <ref *7> ƒ storeHTTPOptions(length: 1) {},
+        _connectionListener: [Circular: *4],
+        httpServerPreClose: <ref *8> ƒ httpServerPreClose(length: 1) {},
         kConnectionsCheckingInterval: Symbol(http.server.connectionsCheckingInterval)
     },
-    kConnectionsCheckingInterval: Symbol(http.server.connectionsCheckingInterval)
+    httpServerPreClose: [Circular: *8],
+    kConnectionsCheckingInterval: Symbol(http.server.connectionsCheckingInterval),
+    setupConnectionsTracking: [Circular: *6],
+    storeHTTPOptions: [Circular: *7]
 }
 ```
 
@@ -614,7 +620,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     },
     translatePeerCertificate: [Circular: *5]
 }
-(node:2440) [DEP0192] DeprecationWarning: The _tls_common module is deprecated. Use `node:tls` instead.
+(node:2437) [DEP0192] DeprecationWarning: The _tls_common module is deprecated. Use `node:tls` instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
@@ -633,7 +639,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     },
     translatePeerCertificate: [Circular: *6]
 }
-(node:2444) [DEP0192] DeprecationWarning: The _tls_common module is deprecated. Use `node:tls` instead.
+(node:2440) [DEP0192] DeprecationWarning: The _tls_common module is deprecated. Use `node:tls` instead.
 (Use `bun --trace-warnings ...` to show where the warning was created)
 ```
 
@@ -659,7 +665,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         connect: [Circular: *4]
     }
 }
-(node:2452) [DEP0192] DeprecationWarning: The _tls_wrap module is deprecated. Use `node:tls` instead.
+(node:2442) [DEP0192] DeprecationWarning: The _tls_wrap module is deprecated. Use `node:tls` instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
@@ -678,7 +684,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         connect: [Circular: *4]
     }
 }
-(node:2467) [DEP0192] DeprecationWarning: The _tls_wrap module is deprecated. Use `node:tls` instead.
+(node:2457) [DEP0192] DeprecationWarning: The _tls_wrap module is deprecated. Use `node:tls` instead.
 (Use `bun --trace-warnings ...` to show where the warning was created)
 ```
 
@@ -3334,11 +3340,17 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     NOTIMP: "ENOTIMP",
     NOTINITIALIZED: "ENOTINITIALIZED",
     REFUSED: "EREFUSED",
-    Resolver: <ref *2> class Resolver {},
+    Resolver: <ref *2> class Resolver extends ResolverBase {},
     SERVFAIL: "ESERVFAIL",
     TIMEOUT: "ETIMEOUT",
     V4MAPPED: 8,
     default: {
+        lookup: <ref *4> ƒ lookup(length: 3) {},
+        lookupService: <ref *5> ƒ lookupService(length: 3) {},
+        Resolver: [Circular: *2],
+        getDefaultResultOrder: <ref *6> ƒ getDefaultResultOrder(length: 0) {},
+        setDefaultResultOrder: <ref *7> ƒ setDefaultResultOrder(length: 1) {},
+        setServers: <ref *8> ƒ defaultResolverSetServers(length: 1) {},
         ADDRCONFIG: 32,
         ALL: 16,
         V4MAPPED: 8,
@@ -3366,59 +3378,29 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         LOADIPHLPAPI: "ELOADIPHLPAPI",
         ADDRGETNETWORKPARAMS: "EADDRGETNETWORKPARAMS",
         CANCELLED: "ECANCELLED",
-        lookup: <ref *4> ƒ lookup(length: 3) {
-            Symbol(nodejs.util.promisify.custom): <ref *5> ƒ lookup(length: 2) {}
-        },
-        lookupService: <ref *6> ƒ lookupService(length: 3) {
-            Symbol(nodejs.util.promisify.custom): <ref *7> ƒ lookupService(length: 2) {}
-        },
-        Resolver: [Circular: *2],
-        setServers: <ref *8> ƒ setServers(length: 1) {},
-        setDefaultResultOrder: <ref *9> ƒ setDefaultResultOrder(length: 1) {},
-        getDefaultResultOrder: <ref *10> ƒ getDefaultResultOrder(length: 0) {},
-        resolve: <ref *11> ƒ resolve(length: 3) {
-            Symbol(nodejs.util.promisify.custom): <ref *12> ƒ resolve(length: 2) {}
-        },
-        reverse: <ref *13> ƒ reverse(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *14> ƒ reverse(length: 1) {}
-        },
-        resolve4: <ref *15> ƒ resolve4(length: 3) {
-            Symbol(nodejs.util.promisify.custom): <ref *16> ƒ resolve4(length: 2) {}
-        },
-        resolve6: <ref *17> ƒ resolve6(length: 3) {
-            Symbol(nodejs.util.promisify.custom): <ref *18> ƒ resolve6(length: 2) {}
-        },
-        resolveAny: <ref *19> ƒ resolveAny(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *20> ƒ resolveAny(length: 1) {}
-        },
-        resolveCname: <ref *21> ƒ resolveCname(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *22> ƒ resolveCname(length: 1) {}
-        },
-        resolveCaa: <ref *23> ƒ resolveCaa(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *24> ƒ resolveCaa(length: 1) {}
-        },
-        resolveMx: <ref *25> ƒ resolveMx(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *26> ƒ resolveMx(length: 1) {}
-        },
-        resolveNs: <ref *27> ƒ resolveNs(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *28> ƒ resolveNs(length: 1) {}
-        },
-        resolvePtr: <ref *29> ƒ resolvePtr(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *30> ƒ resolvePtr(length: 1) {}
-        },
-        resolveSoa: <ref *31> ƒ resolveSoa(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *32> ƒ resolveSoa(length: 1) {}
-        },
-        resolveSrv: <ref *33> ƒ resolveSrv(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *34> ƒ resolveSrv(length: 1) {}
-        },
-        resolveTxt: <ref *35> ƒ resolveTxt(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *36> ƒ resolveTxt(length: 1) {}
-        },
-        resolveNaptr: <ref *37> ƒ resolveNaptr(length: 2) {
-            Symbol(nodejs.util.promisify.custom): <ref *38> ƒ resolveNaptr(length: 1) {}
-        },
-        promises: <ref *39> {
+        getServers: <ref *9> ƒ bound getServers(length: 0) {},
+        resolve: <ref *10> ƒ bound resolve(length: 3) {},
+        resolve4: <ref *11> ƒ bound queryA(length: 2) {},
+        resolve6: <ref *12> ƒ bound queryAaaa(length: 2) {},
+        resolveAny: <ref *13> ƒ bound queryAny(length: 2) {},
+        resolveCaa: <ref *14> ƒ bound queryCaa(length: 2) {},
+        resolveCname: <ref *15> ƒ bound queryCname(length: 2) {},
+        resolveMx: <ref *16> ƒ bound queryMx(length: 2) {},
+        resolveNaptr: <ref *17> ƒ bound queryNaptr(length: 2) {},
+        resolveNs: <ref *18> ƒ bound queryNs(length: 2) {},
+        resolvePtr: <ref *19> ƒ bound queryPtr(length: 2) {},
+        resolveSoa: <ref *20> ƒ bound querySoa(length: 2) {},
+        resolveSrv: <ref *21> ƒ bound querySrv(length: 2) {},
+        resolveTlsa: <ref *22> ƒ bound queryTlsa(length: 2) {},
+        resolveTxt: <ref *23> ƒ bound queryTxt(length: 2) {},
+        reverse: <ref *24> ƒ bound getHostByAddr(length: 2) {},
+        [get/set] promises: <ref *25> {
+            lookup: ƒ lookup(length: 2) {},
+            lookupService: ƒ lookupService(length: 2) {},
+            Resolver: class Resolver extends ResolverBase {},
+            getDefaultResultOrder: [Circular: *6],
+            setDefaultResultOrder: [Circular: *7],
+            setServers: [Circular: *8],
             NODATA: "ENODATA",
             FORMERR: "EFORMERR",
             SERVFAIL: "ESERVFAIL",
@@ -3443,50 +3425,45 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             LOADIPHLPAPI: "ELOADIPHLPAPI",
             ADDRGETNETWORKPARAMS: "EADDRGETNETWORKPARAMS",
             CANCELLED: "ECANCELLED",
-            lookup: [Circular: *5],
-            lookupService: [Circular: *7],
-            resolve: [Circular: *12],
-            resolve4: [Circular: *16],
-            resolve6: [Circular: *18],
-            resolveAny: [Circular: *20],
-            resolveSrv: [Circular: *34],
-            resolveTxt: [Circular: *36],
-            resolveSoa: [Circular: *32],
-            resolveNaptr: [Circular: *38],
-            resolveMx: [Circular: *26],
-            resolveCaa: [Circular: *24],
-            resolveNs: [Circular: *28],
-            resolvePtr: [Circular: *30],
-            resolveCname: [Circular: *22],
-            reverse: [Circular: *14],
-            Resolver: class Resolver {},
-            getDefaultResultOrder: [Circular: *10],
-            setDefaultResultOrder: [Circular: *9],
-            getServers: <ref *41> ƒ getServers(length: 0) {},
-            setServers: [Circular: *8]
-        },
-        getServers: [Circular: *41]
+            getServers: ƒ bound getServers(length: 0) {},
+            resolve: ƒ bound resolve(length: 2) {},
+            resolve4: ƒ bound queryA(length: 2) {},
+            resolve6: ƒ bound queryAaaa(length: 2) {},
+            resolveAny: ƒ bound queryAny(length: 2) {},
+            resolveCaa: ƒ bound queryCaa(length: 2) {},
+            resolveCname: ƒ bound queryCname(length: 2) {},
+            resolveMx: ƒ bound queryMx(length: 2) {},
+            resolveNaptr: ƒ bound queryNaptr(length: 2) {},
+            resolveNs: ƒ bound queryNs(length: 2) {},
+            resolvePtr: ƒ bound queryPtr(length: 2) {},
+            resolveSoa: ƒ bound querySoa(length: 2) {},
+            resolveSrv: ƒ bound querySrv(length: 2) {},
+            resolveTlsa: ƒ bound queryTlsa(length: 2) {},
+            resolveTxt: ƒ bound queryTxt(length: 2) {},
+            reverse: ƒ bound getHostByAddr(length: 2) {}
+        }
     },
-    getDefaultResultOrder: [Circular: *10],
-    getServers: [Circular: *41],
+    getDefaultResultOrder: [Circular: *6],
+    getServers: [Circular: *9],
     lookup: [Circular: *4],
-    lookupService: [Circular: *6],
-    promises: [Circular: *39],
-    resolve: [Circular: *11],
-    resolve4: [Circular: *15],
-    resolve6: [Circular: *17],
-    resolveAny: [Circular: *19],
-    resolveCaa: [Circular: *23],
-    resolveCname: [Circular: *21],
-    resolveMx: [Circular: *25],
-    resolveNaptr: [Circular: *37],
-    resolveNs: [Circular: *27],
-    resolvePtr: [Circular: *29],
-    resolveSoa: [Circular: *31],
-    resolveSrv: [Circular: *33],
-    resolveTxt: [Circular: *35],
-    reverse: [Circular: *13],
-    setDefaultResultOrder: [Circular: *9],
+    lookupService: [Circular: *5],
+    promises: [Circular: *25],
+    resolve: [Circular: *10],
+    resolve4: [Circular: *11],
+    resolve6: [Circular: *12],
+    resolveAny: [Circular: *13],
+    resolveCaa: [Circular: *14],
+    resolveCname: [Circular: *15],
+    resolveMx: [Circular: *16],
+    resolveNaptr: [Circular: *17],
+    resolveNs: [Circular: *18],
+    resolvePtr: [Circular: *19],
+    resolveSoa: [Circular: *20],
+    resolveSrv: [Circular: *21],
+    resolveTlsa: [Circular: *22],
+    resolveTxt: [Circular: *23],
+    reverse: [Circular: *24],
+    setDefaultResultOrder: [Circular: *7],
     setServers: [Circular: *8]
 }
 ```
@@ -3625,10 +3602,16 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     NOTIMP: "ENOTIMP",
     NOTINITIALIZED: "ENOTINITIALIZED",
     REFUSED: "EREFUSED",
-    Resolver: <ref *2> class Resolver {},
+    Resolver: <ref *2> class Resolver extends ResolverBase {},
     SERVFAIL: "ESERVFAIL",
     TIMEOUT: "ETIMEOUT",
     default: {
+        lookup: <ref *4> ƒ lookup(length: 2) {},
+        lookupService: <ref *5> ƒ lookupService(length: 2) {},
+        Resolver: [Circular: *2],
+        getDefaultResultOrder: <ref *6> ƒ getDefaultResultOrder(length: 0) {},
+        setDefaultResultOrder: <ref *7> ƒ setDefaultResultOrder(length: 1) {},
+        setServers: <ref *8> ƒ defaultResolverSetServers(length: 1) {},
         NODATA: "ENODATA",
         FORMERR: "EFORMERR",
         SERVFAIL: "ESERVFAIL",
@@ -3653,48 +3636,44 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         LOADIPHLPAPI: "ELOADIPHLPAPI",
         ADDRGETNETWORKPARAMS: "EADDRGETNETWORKPARAMS",
         CANCELLED: "ECANCELLED",
-        lookup: <ref *4> ƒ lookup(length: 2) {},
-        lookupService: <ref *5> ƒ lookupService(length: 2) {},
-        resolve: <ref *6> ƒ resolve(length: 2) {},
-        resolve4: <ref *7> ƒ resolve4(length: 2) {},
-        resolve6: <ref *8> ƒ resolve6(length: 2) {},
-        resolveAny: <ref *9> ƒ resolveAny(length: 1) {},
-        resolveSrv: <ref *10> ƒ resolveSrv(length: 1) {},
-        resolveTxt: <ref *11> ƒ resolveTxt(length: 1) {},
-        resolveSoa: <ref *12> ƒ resolveSoa(length: 1) {},
-        resolveNaptr: <ref *13> ƒ resolveNaptr(length: 1) {},
-        resolveMx: <ref *14> ƒ resolveMx(length: 1) {},
-        resolveCaa: <ref *15> ƒ resolveCaa(length: 1) {},
-        resolveNs: <ref *16> ƒ resolveNs(length: 1) {},
-        resolvePtr: <ref *17> ƒ resolvePtr(length: 1) {},
-        resolveCname: <ref *18> ƒ resolveCname(length: 1) {},
-        reverse: <ref *19> ƒ reverse(length: 1) {},
-        Resolver: [Circular: *2],
-        getDefaultResultOrder: <ref *20> ƒ getDefaultResultOrder(length: 0) {},
-        setDefaultResultOrder: <ref *21> ƒ setDefaultResultOrder(length: 1) {},
-        getServers: <ref *22> ƒ getServers(length: 0) {},
-        setServers: <ref *23> ƒ setServers(length: 1) {}
+        getServers: <ref *9> ƒ bound getServers(length: 0) {},
+        resolve: <ref *10> ƒ bound resolve(length: 2) {},
+        resolve4: <ref *11> ƒ bound queryA(length: 2) {},
+        resolve6: <ref *12> ƒ bound queryAaaa(length: 2) {},
+        resolveAny: <ref *13> ƒ bound queryAny(length: 2) {},
+        resolveCaa: <ref *14> ƒ bound queryCaa(length: 2) {},
+        resolveCname: <ref *15> ƒ bound queryCname(length: 2) {},
+        resolveMx: <ref *16> ƒ bound queryMx(length: 2) {},
+        resolveNaptr: <ref *17> ƒ bound queryNaptr(length: 2) {},
+        resolveNs: <ref *18> ƒ bound queryNs(length: 2) {},
+        resolvePtr: <ref *19> ƒ bound queryPtr(length: 2) {},
+        resolveSoa: <ref *20> ƒ bound querySoa(length: 2) {},
+        resolveSrv: <ref *21> ƒ bound querySrv(length: 2) {},
+        resolveTlsa: <ref *22> ƒ bound queryTlsa(length: 2) {},
+        resolveTxt: <ref *23> ƒ bound queryTxt(length: 2) {},
+        reverse: <ref *24> ƒ bound getHostByAddr(length: 2) {}
     },
-    getDefaultResultOrder: [Circular: *20],
-    getServers: [Circular: *22],
+    getDefaultResultOrder: [Circular: *6],
+    getServers: [Circular: *9],
     lookup: [Circular: *4],
     lookupService: [Circular: *5],
-    resolve: [Circular: *6],
-    resolve4: [Circular: *7],
-    resolve6: [Circular: *8],
-    resolveAny: [Circular: *9],
-    resolveCaa: [Circular: *15],
-    resolveCname: [Circular: *18],
-    resolveMx: [Circular: *14],
-    resolveNaptr: [Circular: *13],
-    resolveNs: [Circular: *16],
-    resolvePtr: [Circular: *17],
-    resolveSoa: [Circular: *12],
-    resolveSrv: [Circular: *10],
-    resolveTxt: [Circular: *11],
-    reverse: [Circular: *19],
-    setDefaultResultOrder: [Circular: *21],
-    setServers: [Circular: *23]
+    resolve: [Circular: *10],
+    resolve4: [Circular: *11],
+    resolve6: [Circular: *12],
+    resolveAny: [Circular: *13],
+    resolveCaa: [Circular: *14],
+    resolveCname: [Circular: *15],
+    resolveMx: [Circular: *16],
+    resolveNaptr: [Circular: *17],
+    resolveNs: [Circular: *18],
+    resolvePtr: [Circular: *19],
+    resolveSoa: [Circular: *20],
+    resolveSrv: [Circular: *21],
+    resolveTlsa: [Circular: *22],
+    resolveTxt: [Circular: *23],
+    reverse: [Circular: *24],
+    setDefaultResultOrder: [Circular: *7],
+    setServers: [Circular: *8]
 }
 ```
 
@@ -5141,23 +5120,25 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         CLOSING: 2,
         CLOSED: 3
     },
-    createServer: <ref *13> ƒ createServer(length: 2) {},
+    _connectionListener: <ref *13> ƒ connectionListener(length: 1) {},
+    createServer: <ref *14> ƒ createServer(length: 2) {},
     default: {
+        _connectionListener: [Circular: *13],
         Agent: [Circular: *2],
         Server: [Circular: *10],
         METHODS: [Circular: *6],
         STATUS_CODES: [Circular: *9],
-        createServer: [Circular: *13],
+        createServer: [Circular: *14],
         ServerResponse: [Circular: *11],
         IncomingMessage: [Circular: *5],
-        request: <ref *15> ƒ request(length: 3) {},
-        get: <ref *16> ƒ get(length: 3) {},
+        request: <ref *16> ƒ request(length: 3) {},
+        get: <ref *17> ƒ get(length: 3) {},
         [get/set] maxHeaderSize: 16384,
-        validateHeaderName: <ref *17> ƒ validateHeaderName(length: 2) {},
-        validateHeaderValue: <ref *18> ƒ validateHeaderValue(length: 2) {},
-        setMaxIdleHTTPParsers: <ref *19> ƒ setMaxIdleHTTPParsers(length: 1) {},
-        setGlobalProxyFromEnv: <ref *20> ƒ setGlobalProxyFromEnv(length: 0) {},
-        [get/set] globalAgent: <ref *21> Agent {
+        validateHeaderName: <ref *18> ƒ validateHeaderName(length: 2) {},
+        validateHeaderValue: <ref *19> ƒ validateHeaderValue(length: 2) {},
+        setMaxIdleHTTPParsers: <ref *20> ƒ setMaxIdleHTTPParsers(length: 1) {},
+        setGlobalProxyFromEnv: <ref *21> ƒ setGlobalProxyFromEnv(length: 0) {},
+        [get/set] globalAgent: <ref *22> Agent {
             _events: [Object: null prototype] {
                 free: ƒ (length: 2) {},
                 newListener: ƒ maybeEnableKeylog(length: 1) {}
@@ -5194,14 +5175,14 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         CloseEvent: [Circular: *4],
         MessageEvent: [Circular: *7]
     },
-    get: [Circular: *16],
-    globalAgent: [Circular: *21],
+    get: [Circular: *17],
+    globalAgent: [Circular: *22],
     maxHeaderSize: 16384,
-    request: [Circular: *15],
-    setGlobalProxyFromEnv: [Circular: *20],
-    setMaxIdleHTTPParsers: [Circular: *19],
-    validateHeaderName: [Circular: *17],
-    validateHeaderValue: [Circular: *18]
+    request: [Circular: *16],
+    setGlobalProxyFromEnv: [Circular: *21],
+    setMaxIdleHTTPParsers: [Circular: *20],
+    validateHeaderName: [Circular: *18],
+    validateHeaderValue: [Circular: *19]
 }
 ```
 
@@ -5762,7 +5743,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
                 assertIsObject: ƒ ::bunternal::(length: 3) {},
                 assertIsArray: ƒ ::bunternal::(length: 3) {},
                 assertWithinRange: ƒ assertWithinRange(length: 2) {},
-                assertValidPseudoHeader: ƒ ::bunternal::(length: 1) {},
+                assertValidPseudoHeader: ƒ assertValidPseudoHeader(length: 1) {},
                 sessionName: ƒ sessionName(length: 1) {},
                 NghttpError: class NghttpError extends Error {}
             }
@@ -6277,7 +6258,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     Module: <ref *2> ƒ Module(length: 0) {
         _cache: <ref *3> [Object: null prototype] {},
         _pathCache: <ref *4> [Object: null prototype] {
-            /tmp/fs-fixture-1795997888387-1/module.mjs: "/tmp/fs-fixture-1795997888387-1/module.mjs"
+            /tmp/fs-fixture-1796602629017-1/module.mjs: "/tmp/fs-fixture-1796602629017-1/module.mjs"
         },
         _extensions: <ref *5> [Object: null prototype] {
             .js: ƒ (length: 2) {},
@@ -6436,7 +6417,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
 [Object: null prototype] {
     Module: <ref *2> ƒ Module(length: 1) {
         _cache: <ref *3> {
-            /tmp/fs-fixture-1795997888387-1/inspect.mjs: {
+            /tmp/fs-fixture-1796602629017-1/inspect.mjs: {
                 exports: [Object: null prototype] {
                     inspect: ƒ inspect(length: 1) {}
                 }
@@ -8022,7 +8003,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     arch: "x64",
     argv: <ref *23> [
         "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
-        "/tmp/fs-fixture-1795997888387-1/process.mjs"
+        "/tmp/fs-fixture-1796602629017-1/process.mjs"
     ],
     argv0: "node",
     availableMemory: <ref *24> ƒ availableMemory(length: 0) {},
@@ -9133,7 +9114,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         setgid: <ref *115> ƒ (length: 1) {},
         setuid: <ref *116> ƒ (length: 1) {},
         env: <ref *117>  {
-            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             npm_package_devDependencies__types_node: "^18.15.11",
             DOTNET_NOLOGO: "1",
             USER: "runner",
@@ -9141,7 +9122,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             CI: "true",
             USE_BAZEL_FALLBACK_VERSION: "silent:",
             RUNNER_ENVIRONMENT: "github-hosted",
-            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             PIPX_HOME: "/opt/pipx",
             npm_node_execpath: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
             SHLVL: "1",
@@ -9154,7 +9135,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             PIPX_BIN_DIR: "/opt/pipx_bin",
             GITHUB_REPOSITORY_OWNER: "privatenumber",
             npm_package_dependencies_comment_mark: "^1.1.1",
-            GRADLE_HOME: "/usr/share/gradle-9.9.2",
+            GRADLE_HOME: "/usr/share/gradle-9.9.3",
             ANDROID_NDK_LATEST_HOME: "/usr/local/lib/android/sdk/ndk/30.0.16248370",
             JAVA_HOME_21_X64: "/usr/lib/jvm/temurin-21-jdk-amd64",
             GITHUB_RETENTION_DAYS: "90",
@@ -9162,23 +9143,23 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             POWERSHELL_DISTRIBUTION_CHANNEL: "GitHub-Actions-Linux",
             AZURE_EXTENSION_DIR: "/opt/az/azcliextensions",
             GITHUB_HEAD_REF: "",
-            SYSTEMD_EXEC_PID: "1971",
-            ACTIONS_ORCHESTRATION_ID: "c4185c7c-b125-8ea9-a52a-6b4046a30702.build.__default",
+            SYSTEMD_EXEC_PID: "1968",
+            ACTIONS_ORCHESTRATION_ID: "0d24a619-c8d9-88ae-a035-c3e14636e641.build.__default",
             GITHUB_GRAPHQL_URL: "https://api.github.com/graphql",
             JAVA_HOME_25_X64: "/usr/lib/jvm/temurin-25-jdk-amd64",
             NVM_DIR: "/home/runner/.nvm",
             npm_package_dependencies_fs_fixture: "^1.2.0",
             DOTNET_SKIP_FIRST_TIME_EXPERIENCE: "1",
             JAVA_HOME_17_X64: "/usr/lib/jvm/temurin-17-jdk-amd64",
-            ImageVersion: "20261122.9.1",
+            ImageVersion: "20261129.15.1",
             LOGNAME: "runner",
             RUNNER_OS: "Linux",
             GITHUB_API_URL: "https://api.github.com",
-            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             SWIFT_PATH: "/usr/share/swift/usr/bin",
             npm_package_devDependencies_lintroll: "^1.10.0",
             CHROMEWEBDRIVER: "/usr/local/share/chromedriver-linux64",
-            JOURNAL_STREAM: "10:15009",
+            JOURNAL_STREAM: "10:18594",
             GITHUB_WORKFLOW: "Compare Bun and Node.js",
             _: "/home/runner/setup-pnpm/node_modules/.bin/pnpm",
             npm_package_private: "true",
@@ -9187,10 +9168,10 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             npm_config_registry: "https://registry.npmjs.org/",
             ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: "/opt/actionarchivecache",
             GOROOT_1_25_X64: "/opt/hostedtoolcache/go/1.25.14/x64",
-            GITHUB_RUN_ID: "46328046817",
+            GITHUB_RUN_ID: "47721335125",
             GITHUB_REF_TYPE: "branch",
             BOOTSTRAP_HASKELL_NONINTERACTIVE: "1",
-            GITHUB_WORKFLOW_SHA: "63f7e90ea59f6cbd12725540d1d6d6988db91205",
+            GITHUB_WORKFLOW_SHA: "83ed2e96af10eae42ab9162ace8b32297a503b69",
             GOROOT_1_26_X64: "/opt/hostedtoolcache/go/1.26.11/x64",
             GITHUB_BASE_REF: "",
             ImageOS: "ubuntu26",
@@ -9203,12 +9184,12 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             PATH: "/home/runner/work/compare-bun-node/compare-bun-node/node_modules/.bin:/home/runner/setup-pnpm/node_m…",
             ANT_HOME: "/usr/share/ant",
             DOTNET_MULTILEVEL_LOOKUP: "0",
-            RUNNER_TRACKING_ID: "github_b19ad219-a253-4d2d-afe4-6d6326247771",
-            INVOCATION_ID: "29bf47aa99e14140b1ccffb3a9815c8b",
+            RUNNER_TRACKING_ID: "github_18d2a927-25be-49f8-8d6d-a9e85fbe13d5",
+            INVOCATION_ID: "f03b0c997b844a02a40633ac70c8c994",
             RUNNER_TOOL_CACHE: "/opt/hostedtoolcache",
             NODE: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
             GITHUB_ACTION: "__run",
-            GITHUB_RUN_NUMBER: "211",
+            GITHUB_RUN_NUMBER: "212",
             GITHUB_TRIGGERING_ACTOR: "privatenumber",
             RUNNER_ARCH: "X64",
             XDG_RUNTIME_DIR: "/run/user/1001",
@@ -9216,7 +9197,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             npm_config_frozen_lockfile: "",
             LANG: "C.UTF-8",
             VCPKG_INSTALLATION_ROOT: "/usr/local/share/vcpkg",
-            RUNNER_NAME: "GitHub Actions 1000026346",
+            RUNNER_NAME: "GitHub Actions 1000026581",
             XDG_CONFIG_HOME: "/home/runner/.config",
             GITHUB_REF_NAME: "master",
             GITHUB_REPOSITORY: "privatenumber/compare-bun-node",
@@ -9238,7 +9219,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             GITHUB_JOB: "build",
             npm_package_author: "Hiroki Osame <hiroki.osame@gmail.com>",
             npm_package_dependencies_execa: "^7.1.1",
-            GITHUB_SHA: "63f7e90ea59f6cbd12725540d1d6d6988db91205",
+            GITHUB_SHA: "83ed2e96af10eae42ab9162ace8b32297a503b69",
             GITHUB_RUN_ATTEMPT: "1",
             ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: "1",
             GITHUB_REF: "refs/heads/master",
@@ -9246,7 +9227,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             ANDROID_SDK_ROOT: "/usr/local/lib/android/sdk",
             npm_package_license: "MIT",
             npm_package_devDependencies_tsx: "^3.12.6",
-            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             JAVA_HOME: "/usr/lib/jvm/temurin-25-jdk-amd64",
             PWD: "/home/runner/work/compare-bun-node/compare-bun-node",
             GITHUB_ACTOR_ID: "1075694",
@@ -9259,12 +9240,12 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             GITHUB_SERVER_URL: "https://github.com",
             GECKOWEBDRIVER: "/usr/local/share/gecko_driver",
             GHCUP_INSTALL_BASE_PREFIX: "/usr/local",
-            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             EDGEWEBDRIVER: "/usr/local/share/edge_driver",
             npm_command: "run-script",
             PNPM_SCRIPT_SRC_DIR: "/home/runner/work/compare-bun-node/compare-bun-node",
             ANDROID_NDK: "/usr/local/lib/android/sdk/ndk/27.3.13750724",
-            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             SGX_AESM_ADDR: "1",
             PSModulePath: "/root/.local/share/powershell/Modules:/usr/local/share/powershell/Modules:/opt/microsoft/powershell/…",
             CHROME_BIN: "/usr/bin/google-chrome",
@@ -9273,14 +9254,14 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             PNPM_HOME: "/home/runner/setup-pnpm/node_modules/.bin",
             npm_package_lint_staged____ts_js_: "lintroll --cache",
             ANDROID_NDK_HOME: "/usr/local/lib/android/sdk/ndk/27.3.13750724",
-            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             INIT_CWD: "/home/runner/work/compare-bun-node/compare-bun-node"
         },
         title: "node",
         argv: [Circular: *23],
         execArgv: <ref *118> [],
-        pid: 2862,
-        ppid: 2353,
+        pid: 2883,
+        ppid: 2354,
         execPath: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
         debugPort: 9229,
         argv0: "node",
@@ -9328,9 +9309,9 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     moduleLoadList: [Circular: *48],
     nextTick: [Circular: *79],
     openStdin: [Circular: *69],
-    pid: 2862,
+    pid: 2883,
     platform: "linux",
-    ppid: 2353,
+    ppid: 2354,
     reallyExit: [Circular: *52],
     ref: [Circular: *61],
     release: [Circular: *47],
@@ -9381,7 +9362,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     arch: "x64",
     argv: <ref *17> [
         "/home/runner/.bun/bin/bun",
-        "/tmp/fs-fixture-1795997888387-1/process.mjs"
+        "/tmp/fs-fixture-1796602629017-1/process.mjs"
     ],
     argv0: "bun",
     assert: <ref *18> ƒ assert(length: 1) {},
@@ -9460,7 +9441,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         dlopen: <ref *36> ƒ dlopen(length: 1) {},
         emitWarning: <ref *37> ƒ emitWarning(length: 1) {},
         env: <ref *38> {
-            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             npm_package_devDependencies__types_node: "^18.15.11",
             DOTNET_NOLOGO: "1",
             USER: "runner",
@@ -9468,7 +9449,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             CI: "true",
             USE_BAZEL_FALLBACK_VERSION: "silent:",
             RUNNER_ENVIRONMENT: "github-hosted",
-            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             PIPX_HOME: "/opt/pipx",
             npm_node_execpath: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
             SHLVL: "1",
@@ -9481,7 +9462,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             PIPX_BIN_DIR: "/opt/pipx_bin",
             GITHUB_REPOSITORY_OWNER: "privatenumber",
             npm_package_dependencies_comment_mark: "^1.1.1",
-            GRADLE_HOME: "/usr/share/gradle-9.9.2",
+            GRADLE_HOME: "/usr/share/gradle-9.9.3",
             ANDROID_NDK_LATEST_HOME: "/usr/local/lib/android/sdk/ndk/30.0.16248370",
             JAVA_HOME_21_X64: "/usr/lib/jvm/temurin-21-jdk-amd64",
             GITHUB_RETENTION_DAYS: "90",
@@ -9489,23 +9470,23 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             POWERSHELL_DISTRIBUTION_CHANNEL: "GitHub-Actions-Linux",
             AZURE_EXTENSION_DIR: "/opt/az/azcliextensions",
             GITHUB_HEAD_REF: "",
-            SYSTEMD_EXEC_PID: "1971",
-            ACTIONS_ORCHESTRATION_ID: "c4185c7c-b125-8ea9-a52a-6b4046a30702.build.__default",
+            SYSTEMD_EXEC_PID: "1968",
+            ACTIONS_ORCHESTRATION_ID: "0d24a619-c8d9-88ae-a035-c3e14636e641.build.__default",
             GITHUB_GRAPHQL_URL: "https://api.github.com/graphql",
             JAVA_HOME_25_X64: "/usr/lib/jvm/temurin-25-jdk-amd64",
             NVM_DIR: "/home/runner/.nvm",
             npm_package_dependencies_fs_fixture: "^1.2.0",
             DOTNET_SKIP_FIRST_TIME_EXPERIENCE: "1",
             JAVA_HOME_17_X64: "/usr/lib/jvm/temurin-17-jdk-amd64",
-            ImageVersion: "20261122.9.1",
+            ImageVersion: "20261129.15.1",
             LOGNAME: "runner",
             RUNNER_OS: "Linux",
             GITHUB_API_URL: "https://api.github.com",
-            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             SWIFT_PATH: "/usr/share/swift/usr/bin",
             npm_package_devDependencies_lintroll: "^1.10.0",
             CHROMEWEBDRIVER: "/usr/local/share/chromedriver-linux64",
-            JOURNAL_STREAM: "10:15009",
+            JOURNAL_STREAM: "10:18594",
             GITHUB_WORKFLOW: "Compare Bun and Node.js",
             _: "/home/runner/setup-pnpm/node_modules/.bin/pnpm",
             npm_package_private: "true",
@@ -9514,10 +9495,10 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             npm_config_registry: "https://registry.npmjs.org/",
             ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: "/opt/actionarchivecache",
             GOROOT_1_25_X64: "/opt/hostedtoolcache/go/1.25.14/x64",
-            GITHUB_RUN_ID: "46328046817",
+            GITHUB_RUN_ID: "47721335125",
             GITHUB_REF_TYPE: "branch",
             BOOTSTRAP_HASKELL_NONINTERACTIVE: "1",
-            GITHUB_WORKFLOW_SHA: "63f7e90ea59f6cbd12725540d1d6d6988db91205",
+            GITHUB_WORKFLOW_SHA: "83ed2e96af10eae42ab9162ace8b32297a503b69",
             GOROOT_1_26_X64: "/opt/hostedtoolcache/go/1.26.11/x64",
             GITHUB_BASE_REF: "",
             ImageOS: "ubuntu26",
@@ -9530,12 +9511,12 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             PATH: "/home/runner/work/compare-bun-node/compare-bun-node/node_modules/.bin:/home/runner/setup-pnpm/node_m…",
             ANT_HOME: "/usr/share/ant",
             DOTNET_MULTILEVEL_LOOKUP: "0",
-            RUNNER_TRACKING_ID: "github_b19ad219-a253-4d2d-afe4-6d6326247771",
-            INVOCATION_ID: "29bf47aa99e14140b1ccffb3a9815c8b",
+            RUNNER_TRACKING_ID: "github_18d2a927-25be-49f8-8d6d-a9e85fbe13d5",
+            INVOCATION_ID: "f03b0c997b844a02a40633ac70c8c994",
             RUNNER_TOOL_CACHE: "/opt/hostedtoolcache",
             NODE: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
             GITHUB_ACTION: "__run",
-            GITHUB_RUN_NUMBER: "211",
+            GITHUB_RUN_NUMBER: "212",
             GITHUB_TRIGGERING_ACTOR: "privatenumber",
             RUNNER_ARCH: "X64",
             XDG_RUNTIME_DIR: "/run/user/1001",
@@ -9543,7 +9524,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             npm_config_frozen_lockfile: "",
             LANG: "C.UTF-8",
             VCPKG_INSTALLATION_ROOT: "/usr/local/share/vcpkg",
-            RUNNER_NAME: "GitHub Actions 1000026346",
+            RUNNER_NAME: "GitHub Actions 1000026581",
             XDG_CONFIG_HOME: "/home/runner/.config",
             GITHUB_REF_NAME: "master",
             GITHUB_REPOSITORY: "privatenumber/compare-bun-node",
@@ -9565,7 +9546,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             GITHUB_JOB: "build",
             npm_package_author: "Hiroki Osame <hiroki.osame@gmail.com>",
             npm_package_dependencies_execa: "^7.1.1",
-            GITHUB_SHA: "63f7e90ea59f6cbd12725540d1d6d6988db91205",
+            GITHUB_SHA: "83ed2e96af10eae42ab9162ace8b32297a503b69",
             GITHUB_RUN_ATTEMPT: "1",
             ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: "1",
             GITHUB_REF: "refs/heads/master",
@@ -9573,7 +9554,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             ANDROID_SDK_ROOT: "/usr/local/lib/android/sdk",
             npm_package_license: "MIT",
             npm_package_devDependencies_tsx: "^3.12.6",
-            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             JAVA_HOME: "/usr/lib/jvm/temurin-25-jdk-amd64",
             PWD: "/home/runner/work/compare-bun-node/compare-bun-node",
             GITHUB_ACTOR_ID: "1075694",
@@ -9586,12 +9567,12 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             GITHUB_SERVER_URL: "https://github.com",
             GECKOWEBDRIVER: "/usr/local/share/gecko_driver",
             GHCUP_INSTALL_BASE_PREFIX: "/usr/local",
-            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             EDGEWEBDRIVER: "/usr/local/share/edge_driver",
             npm_command: "run-script",
             PNPM_SCRIPT_SRC_DIR: "/home/runner/work/compare-bun-node/compare-bun-node",
             ANDROID_NDK: "/usr/local/lib/android/sdk/ndk/27.3.13750724",
-            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             SGX_AESM_ADDR: "1",
             PSModulePath: "/root/.local/share/powershell/Modules:/usr/local/share/powershell/Modules:/opt/microsoft/powershell/…",
             CHROME_BIN: "/usr/bin/google-chrome",
@@ -9600,7 +9581,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             PNPM_HOME: "/home/runner/setup-pnpm/node_modules/.bin",
             npm_package_lint_staged____ts_js_: "lintroll --cache",
             ANDROID_NDK_HOME: "/usr/local/lib/android/sdk/ndk/27.3.13750724",
-            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_69d302a9-7d5d-4085-a963-f1be038b1045",
+            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
             INIT_CWD: "/home/runner/work/compare-bun-node/compare-bun-node"
         },
         execArgv: <ref *39> [],
@@ -9639,9 +9620,9 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         moduleLoadList: <ref *51> [],
         nextTick: <ref *52> ƒ nextTick(length: 1) {},
         openStdin: <ref *53> ƒ openStdin(length: 0) {},
-        pid: 2869,
+        pid: 2885,
         platform: "linux",
-        [get/set] ppid: 2353,
+        [get/set] ppid: 2354,
         reallyExit: <ref *54> ƒ reallyExit(length: 1) {},
         ref: <ref *55> ƒ ref(length: 1) {},
         release: <ref *56> {
@@ -9661,7 +9642,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             writeReport: ƒ writeReport(length: 1) {}
         },
         resourceUsage: <ref *60> ƒ resourceUsage(length: 0) {},
-        revision: "618c2546e60bb59832ece3a522da4a3eda7c06bf",
+        revision: "b4928cbc25057180b02c94720de2bb0a50edcdf2",
         send: undefined,
         setSourceMapsEnabled: <ref *61> ƒ setSourceMapsEnabled(length: 1) {},
         setUncaughtExceptionCaptureCallback: <ref *62> ƒ setUncaughtExceptionCaptureCallback(length: 1) {},
@@ -10032,14 +10013,14 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
             openssl: "1.1.0",
             llhttp: "9.4.2",
             mimalloc: "5945551d9ea1e3c83dbf5b198b00a3ec51aee395",
-            uwebsockets: "618c2546e60bb59832ece3a522da4a3eda7c06bf",
-            webkit: "32300d4d274b67f5cd3b3f109da0f0589aff742f",
+            uwebsockets: "b4928cbc25057180b02c94720de2bb0a50edcdf2",
+            webkit: "2a55c6971f2840c02bf3b2f1e113869832cae705",
             zig: "04e7f6ac1e009525bc00934f20199c68f04e0a24",
             zlib: "1.3.2.1-motley",
             tinycc: "05f0fafaa3be31e31d7b4b5c17dc60f62c991171",
             lolhtml: "725ce499aa9b71e38b7a2d0a9fbb6d7294a4079e",
             ares: "1.34.9",
-            usockets: "618c2546e60bb59832ece3a522da4a3eda7c06bf",
+            usockets: "b4928cbc25057180b02c94720de2bb0a50edcdf2",
             zstd: "1.5.7",
             v8: "14.6.202.34-node.40",
             uv: "1.48.0",
@@ -10105,9 +10086,9 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     on: ƒ bound on(length: 2) {},
     once: ƒ bound once(length: 2) {},
     openStdin: [Circular: *53],
-    pid: 2869,
+    pid: 2885,
     platform: "linux",
-    ppid: 2353,
+    ppid: 2354,
     prependListener: ƒ bound prependListener(length: 2) {},
     prependOnceListener: ƒ bound prependOnceListener(length: 2) {},
     rawListeners: ƒ bound rawListeners(length: 1) {},
@@ -10118,7 +10099,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     removeListener: ƒ bound removeListener(length: 2) {},
     report: [Circular: *57],
     resourceUsage: [Circular: *60],
-    revision: "618c2546e60bb59832ece3a522da4a3eda7c06bf",
+    revision: "b4928cbc25057180b02c94720de2bb0a50edcdf2",
     send: undefined,
     setMaxListeners: ƒ bound setMaxListeners(length: 1) {},
     setSourceMapsEnabled: [Circular: *61],
@@ -10170,7 +10151,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     ucs2: [Circular: *4],
     version: "2.1.0"
 }
-(node:2879) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(node:2899) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
@@ -11159,7 +11140,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     transferableAbortSignal: [Circular: *80],
     types: [Circular: *82]
 }
-(node:3009) [DEP0025] DeprecationWarning: sys is deprecated. Use `node:util` instead.
+(node:3021) [DEP0025] DeprecationWarning: sys is deprecated. Use `node:util` instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
@@ -13291,7 +13272,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         WASI: [Circular: *2]
     }
 }
-(node:3140) ExperimentalWarning: WASI is an experimental feature and might change at any time
+(node:3164) ExperimentalWarning: WASI is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
 ```
 
@@ -13743,13 +13724,16 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     Inflate: <ref *8> ƒ Inflate(length: 1) {},
     InflateRaw: <ref *9> ƒ InflateRaw(length: 1) {},
     Unzip: <ref *10> ƒ Unzip(length: 1) {},
-    ZstdCompress: <ref *11> class ZstdCompress extends Zstd {},
-    ZstdDecompress: <ref *12> class ZstdDecompress extends Zstd {},
-    brotliCompress: <ref *13> ƒ brotliCompress(length: 3) {},
-    brotliCompressSync: <ref *14> ƒ brotliCompressSync(length: 2) {},
-    brotliDecompress: <ref *15> ƒ brotliDecompress(length: 3) {},
-    brotliDecompressSync: <ref *16> ƒ brotliDecompressSync(length: 2) {},
-    codes: <ref *17> {
+    ZipBuffer: <ref *11> class ZipBuffer {},
+    ZipEntry: <ref *12> class ZipEntry {},
+    ZipFile: <ref *13> class ZipFile {},
+    ZstdCompress: <ref *14> class ZstdCompress extends Zstd {},
+    ZstdDecompress: <ref *15> class ZstdDecompress extends Zstd {},
+    brotliCompress: <ref *16> ƒ brotliCompress(length: 3) {},
+    brotliCompressSync: <ref *17> ƒ brotliCompressSync(length: 2) {},
+    brotliDecompress: <ref *18> ƒ brotliDecompress(length: 3) {},
+    brotliDecompressSync: <ref *19> ƒ brotliDecompressSync(length: 2) {},
+    codes: <ref *20> {
         0: "Z_OK",
         1: "Z_STREAM_END",
         2: "Z_NEED_DICT",
@@ -13769,7 +13753,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         -5: "Z_BUF_ERROR",
         -6: "Z_VERSION_ERROR"
     },
-    constants: <ref *18> [Object: null prototype] {
+    constants: <ref *21> [Object: null prototype] {
         Z_NO_FLUSH: 0,
         Z_PARTIAL_FLUSH: 1,
         Z_SYNC_FLUSH: 2,
@@ -13942,20 +13926,22 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         ZSTD_error_noForwardProgress_destFull: 80,
         ZSTD_error_noForwardProgress_inputEmpty: 82
     },
-    crc32: <ref *19> ƒ crc32(length: 1) {},
-    createBrotliCompress: <ref *20> ƒ createBrotliCompress(length: 1) {},
-    createBrotliDecompress: <ref *21> ƒ createBrotliDecompress(length: 1) {},
-    createDeflate: <ref *22> ƒ createDeflate(length: 1) {},
-    createDeflateRaw: <ref *23> ƒ createDeflateRaw(length: 1) {},
-    createGunzip: <ref *24> ƒ createGunzip(length: 1) {},
-    createGzip: <ref *25> ƒ createGzip(length: 1) {},
-    createInflate: <ref *26> ƒ createInflate(length: 1) {},
-    createInflateRaw: <ref *27> ƒ createInflateRaw(length: 1) {},
-    createUnzip: <ref *28> ƒ createUnzip(length: 1) {},
-    createZstdCompress: <ref *29> ƒ createZstdCompress(length: 1) {},
-    createZstdDecompress: <ref *30> ƒ createZstdDecompress(length: 1) {},
+    crc32: <ref *22> ƒ crc32(length: 1) {},
+    createBrotliCompress: <ref *23> ƒ createBrotliCompress(length: 1) {},
+    createBrotliDecompress: <ref *24> ƒ createBrotliDecompress(length: 1) {},
+    createDeflate: <ref *25> ƒ createDeflate(length: 1) {},
+    createDeflateRaw: <ref *26> ƒ createDeflateRaw(length: 1) {},
+    createGunzip: <ref *27> ƒ createGunzip(length: 1) {},
+    createGzip: <ref *28> ƒ createGzip(length: 1) {},
+    createInflate: <ref *29> ƒ createInflate(length: 1) {},
+    createInflateRaw: <ref *30> ƒ createInflateRaw(length: 1) {},
+    createUnzip: <ref *31> ƒ createUnzip(length: 1) {},
+    createZipArchive: <ref *32> ƒ createZipArchive(length: 2) {},
+    createZipArchiveSync: <ref *33> ƒ createZipArchiveSync(length: 2) {},
+    createZstdCompress: <ref *34> ƒ createZstdCompress(length: 1) {},
+    createZstdDecompress: <ref *35> ƒ createZstdDecompress(length: 1) {},
     default: {
-        crc32: [Circular: *19],
+        crc32: [Circular: *22],
         Deflate: [Circular: *4],
         Inflate: [Circular: *8],
         Gzip: [Circular: *7],
@@ -13965,62 +13951,73 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
         Unzip: [Circular: *10],
         BrotliCompress: [Circular: *2],
         BrotliDecompress: [Circular: *3],
-        ZstdCompress: [Circular: *11],
-        ZstdDecompress: [Circular: *12],
-        deflate: <ref *32> ƒ deflate(length: 3) {},
-        deflateSync: <ref *33> ƒ deflateSync(length: 2) {},
-        gzip: <ref *34> ƒ gzip(length: 3) {},
-        gzipSync: <ref *35> ƒ gzipSync(length: 2) {},
-        deflateRaw: <ref *36> ƒ deflateRaw(length: 3) {},
-        deflateRawSync: <ref *37> ƒ deflateRawSync(length: 2) {},
-        unzip: <ref *38> ƒ unzip(length: 3) {},
-        unzipSync: <ref *39> ƒ unzipSync(length: 2) {},
-        inflate: <ref *40> ƒ inflate(length: 3) {},
-        inflateSync: <ref *41> ƒ inflateSync(length: 2) {},
-        gunzip: <ref *42> ƒ gunzip(length: 3) {},
-        gunzipSync: <ref *43> ƒ gunzipSync(length: 2) {},
-        inflateRaw: <ref *44> ƒ inflateRaw(length: 3) {},
-        inflateRawSync: <ref *45> ƒ inflateRawSync(length: 2) {},
-        brotliCompress: [Circular: *13],
-        brotliCompressSync: [Circular: *14],
-        brotliDecompress: [Circular: *15],
-        brotliDecompressSync: [Circular: *16],
-        zstdCompress: <ref *46> ƒ zstdCompress(length: 3) {},
-        zstdCompressSync: <ref *47> ƒ zstdCompressSync(length: 2) {},
-        zstdDecompress: <ref *48> ƒ zstdDecompress(length: 3) {},
-        zstdDecompressSync: <ref *49> ƒ zstdDecompressSync(length: 2) {},
-        createDeflate: [Circular: *22],
-        createInflate: [Circular: *26],
-        createDeflateRaw: [Circular: *23],
-        createInflateRaw: [Circular: *27],
-        createGzip: [Circular: *25],
-        createGunzip: [Circular: *24],
-        createUnzip: [Circular: *28],
-        createBrotliCompress: [Circular: *20],
-        createBrotliDecompress: [Circular: *21],
-        createZstdCompress: [Circular: *29],
-        createZstdDecompress: [Circular: *30],
-        constants: [Circular: *18],
-        codes: [Circular: *17]
+        ZstdCompress: [Circular: *14],
+        ZstdDecompress: [Circular: *15],
+        deflate: <ref *37> ƒ deflate(length: 3) {},
+        deflateSync: <ref *38> ƒ deflateSync(length: 2) {},
+        gzip: <ref *39> ƒ gzip(length: 3) {},
+        gzipSync: <ref *40> ƒ gzipSync(length: 2) {},
+        deflateRaw: <ref *41> ƒ deflateRaw(length: 3) {},
+        deflateRawSync: <ref *42> ƒ deflateRawSync(length: 2) {},
+        unzip: <ref *43> ƒ unzip(length: 3) {},
+        unzipSync: <ref *44> ƒ unzipSync(length: 2) {},
+        inflate: <ref *45> ƒ inflate(length: 3) {},
+        inflateSync: <ref *46> ƒ inflateSync(length: 2) {},
+        gunzip: <ref *47> ƒ gunzip(length: 3) {},
+        gunzipSync: <ref *48> ƒ gunzipSync(length: 2) {},
+        inflateRaw: <ref *49> ƒ inflateRaw(length: 3) {},
+        inflateRawSync: <ref *50> ƒ inflateRawSync(length: 2) {},
+        brotliCompress: [Circular: *16],
+        brotliCompressSync: [Circular: *17],
+        brotliDecompress: [Circular: *18],
+        brotliDecompressSync: [Circular: *19],
+        zstdCompress: <ref *51> ƒ zstdCompress(length: 3) {},
+        zstdCompressSync: <ref *52> ƒ zstdCompressSync(length: 2) {},
+        zstdDecompress: <ref *53> ƒ zstdDecompress(length: 3) {},
+        zstdDecompressSync: <ref *54> ƒ zstdDecompressSync(length: 2) {},
+        createDeflate: [Circular: *25],
+        createInflate: [Circular: *29],
+        createDeflateRaw: [Circular: *26],
+        createInflateRaw: [Circular: *30],
+        createGzip: [Circular: *28],
+        createGunzip: [Circular: *27],
+        createUnzip: [Circular: *31],
+        createBrotliCompress: [Circular: *23],
+        createBrotliDecompress: [Circular: *24],
+        createZstdCompress: [Circular: *34],
+        createZstdDecompress: [Circular: *35],
+        ZipEntry: [Circular: *12],
+        ZipFile: [Circular: *13],
+        ZipBuffer: [Circular: *11],
+        createZipArchive: [Circular: *32],
+        createZipArchiveSync: [Circular: *33],
+        zipFiles: <ref *55> ƒ zipFiles(length: 2) {},
+        getMaxZipContentSize: <ref *56> ƒ getMaxZipContentSize(length: 0) {},
+        setMaxZipContentSize: <ref *57> ƒ setMaxZipContentSize(length: 1) {},
+        constants: [Circular: *21],
+        codes: [Circular: *20]
     },
-    deflate: [Circular: *32],
-    deflateRaw: [Circular: *36],
-    deflateRawSync: [Circular: *37],
-    deflateSync: [Circular: *33],
-    gunzip: [Circular: *42],
-    gunzipSync: [Circular: *43],
-    gzip: [Circular: *34],
-    gzipSync: [Circular: *35],
-    inflate: [Circular: *40],
-    inflateRaw: [Circular: *44],
-    inflateRawSync: [Circular: *45],
-    inflateSync: [Circular: *41],
-    unzip: [Circular: *38],
-    unzipSync: [Circular: *39],
-    zstdCompress: [Circular: *46],
-    zstdCompressSync: [Circular: *47],
-    zstdDecompress: [Circular: *48],
-    zstdDecompressSync: [Circular: *49]
+    deflate: [Circular: *37],
+    deflateRaw: [Circular: *41],
+    deflateRawSync: [Circular: *42],
+    deflateSync: [Circular: *38],
+    getMaxZipContentSize: [Circular: *56],
+    gunzip: [Circular: *47],
+    gunzipSync: [Circular: *48],
+    gzip: [Circular: *39],
+    gzipSync: [Circular: *40],
+    inflate: [Circular: *45],
+    inflateRaw: [Circular: *49],
+    inflateRawSync: [Circular: *50],
+    inflateSync: [Circular: *46],
+    setMaxZipContentSize: [Circular: *57],
+    unzip: [Circular: *43],
+    unzipSync: [Circular: *44],
+    zipFiles: [Circular: *55],
+    zstdCompress: [Circular: *51],
+    zstdCompressSync: [Circular: *52],
+    zstdDecompress: [Circular: *53],
+    zstdDecompressSync: [Circular: *54]
 }
 ```
 
@@ -14129,7 +14126,7 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
     toString: [Circular: *33],
     types: [Circular: *36]
 }
-(node:3184) ExperimentalWarning: FFI is an experimental feature and might change at any time
+(node:3197) ExperimentalWarning: FFI is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
 ```
 
@@ -14139,9 +14136,9 @@ _Last updated on <!-- lastUpdated:start -->Nov 30, 2026 with Bun 1.4.6 Node.js v
 2 | 			import * as all from 'node:ffi';
                             ^
 error: Could not resolve: "node:ffi". Maybe you need to "bun install"?
-    at /tmp/fs-fixture-1795997888387-1/node:ffi.mjs:2:25
+    at /tmp/fs-fixture-1796602629017-1/node:ffi.mjs:2:25
 
-Bun v1.4.6-canary.1+618c2546e (Linux x64)
+Bun v1.4.6-canary.1+b4928cbc2 (Linux x64)
 ```
 
 </td></tr></table>
@@ -14176,9 +14173,9 @@ Bun v1.4.6-canary.1+618c2546e (Linux x64)
 2 | 			import * as all from 'node:sea';
                             ^
 error: Could not resolve: "node:sea". Maybe you need to "bun install"?
-    at /tmp/fs-fixture-1795997888387-1/node:sea.mjs:2:25
+    at /tmp/fs-fixture-1796602629017-1/node:sea.mjs:2:25
 
-Bun v1.4.6-canary.1+618c2546e (Linux x64)
+Bun v1.4.6-canary.1+b4928cbc2 (Linux x64)
 ```
 
 </td></tr></table>
@@ -14510,9 +14507,9 @@ Bun v1.4.6-canary.1+618c2546e (Linux x64)
 2 | 			import * as all from 'node:test/reporters';
                             ^
 error: Could not resolve: "node:test/reporters". Maybe you need to "bun install"?
-    at /tmp/fs-fixture-1795997888387-1/node:test_reporters.mjs:2:25
+    at /tmp/fs-fixture-1796602629017-1/node:test_reporters.mjs:2:25
 
-Bun v1.4.6-canary.1+618c2546e (Linux x64)
+Bun v1.4.6-canary.1+b4928cbc2 (Linux x64)
 ```
 
 </td></tr></table>
