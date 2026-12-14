@@ -19,7 +19,7 @@ For more details, refer to the Actions tab.
 
 Bun is a rapidly maturing project and offers excellent opportunities for contributions. If you would like to help improve any aspect of Bun, please visit the [Bun repository](https://github.com/oven-sh/bun).
 
-_Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v26.13.1<!-- lastUpdated:end -->._
+_Last updated on <!-- lastUpdated:start -->Dec 14, 2026 with Bun 1.5.0 Node.js v26.13.1<!-- lastUpdated:end -->._
 
 ## [Node.js APIs](https://nodejs.org/api/) compared
 <!-- builtins:start -->
@@ -620,7 +620,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     },
     translatePeerCertificate: [Circular: *5]
 }
-(node:2437) [DEP0192] DeprecationWarning: The _tls_common module is deprecated. Use `node:tls` instead.
+(node:2663) [DEP0192] DeprecationWarning: The _tls_common module is deprecated. Use `node:tls` instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
@@ -639,7 +639,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     },
     translatePeerCertificate: [Circular: *6]
 }
-(node:2440) [DEP0192] DeprecationWarning: The _tls_common module is deprecated. Use `node:tls` instead.
+(node:2673) [DEP0192] DeprecationWarning: The _tls_common module is deprecated. Use `node:tls` instead.
 (Use `bun --trace-warnings ...` to show where the warning was created)
 ```
 
@@ -665,7 +665,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
         connect: [Circular: *4]
     }
 }
-(node:2442) [DEP0192] DeprecationWarning: The _tls_wrap module is deprecated. Use `node:tls` instead.
+(node:2675) [DEP0192] DeprecationWarning: The _tls_wrap module is deprecated. Use `node:tls` instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
@@ -684,7 +684,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
         connect: [Circular: *4]
     }
 }
-(node:2457) [DEP0192] DeprecationWarning: The _tls_wrap module is deprecated. Use `node:tls` instead.
+(node:2679) [DEP0192] DeprecationWarning: The _tls_wrap module is deprecated. Use `node:tls` instead.
 (Use `bun --trace-warnings ...` to show where the warning was created)
 ```
 
@@ -6258,7 +6258,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     Module: <ref *2> ƒ Module(length: 0) {
         _cache: <ref *3> [Object: null prototype] {},
         _pathCache: <ref *4> [Object: null prototype] {
-            /tmp/fs-fixture-1796602629017-1/module.mjs: "/tmp/fs-fixture-1796602629017-1/module.mjs"
+            /tmp/fs-fixture-1797207605540-1/module.mjs: "/tmp/fs-fixture-1797207605540-1/module.mjs"
         },
         _extensions: <ref *5> [Object: null prototype] {
             .js: ƒ (length: 2) {},
@@ -6417,7 +6417,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
 [Object: null prototype] {
     Module: <ref *2> ƒ Module(length: 1) {
         _cache: <ref *3> {
-            /tmp/fs-fixture-1796602629017-1/inspect.mjs: {
+            /tmp/fs-fixture-1797207605540-1/inspect.mjs: {
                 exports: [Object: null prototype] {
                     inspect: ƒ inspect(length: 1) {}
                 }
@@ -8003,7 +8003,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     arch: "x64",
     argv: <ref *23> [
         "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
-        "/tmp/fs-fixture-1796602629017-1/process.mjs"
+        "/tmp/fs-fixture-1797207605540-1/process.mjs"
     ],
     argv0: "node",
     availableMemory: <ref *24> ƒ availableMemory(length: 0) {},
@@ -9114,7 +9114,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
         setgid: <ref *115> ƒ (length: 1) {},
         setuid: <ref *116> ƒ (length: 1) {},
         env: <ref *117>  {
-            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_ce44c08e-debf-42e3-b13b-74d43b937223",
             npm_package_devDependencies__types_node: "^18.15.11",
             DOTNET_NOLOGO: "1",
             USER: "runner",
@@ -9122,7 +9122,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             CI: "true",
             USE_BAZEL_FALLBACK_VERSION: "silent:",
             RUNNER_ENVIRONMENT: "github-hosted",
-            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_ce44c08e-debf-42e3-b13b-74d43b937223",
             PIPX_HOME: "/opt/pipx",
             npm_node_execpath: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
             SHLVL: "1",
@@ -9143,8 +9143,8 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             POWERSHELL_DISTRIBUTION_CHANNEL: "GitHub-Actions-Linux",
             AZURE_EXTENSION_DIR: "/opt/az/azcliextensions",
             GITHUB_HEAD_REF: "",
-            SYSTEMD_EXEC_PID: "1968",
-            ACTIONS_ORCHESTRATION_ID: "0d24a619-c8d9-88ae-a035-c3e14636e641.build.__default",
+            SYSTEMD_EXEC_PID: "2156",
+            ACTIONS_ORCHESTRATION_ID: "0f0df4b1-b905-8da5-8dd0-f602a6bf3fae.build.__default",
             GITHUB_GRAPHQL_URL: "https://api.github.com/graphql",
             JAVA_HOME_25_X64: "/usr/lib/jvm/temurin-25-jdk-amd64",
             NVM_DIR: "/home/runner/.nvm",
@@ -9155,11 +9155,11 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             LOGNAME: "runner",
             RUNNER_OS: "Linux",
             GITHUB_API_URL: "https://api.github.com",
-            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_ce44c08e-debf-42e3-b13b-74d43b937223",
             SWIFT_PATH: "/usr/share/swift/usr/bin",
             npm_package_devDependencies_lintroll: "^1.10.0",
             CHROMEWEBDRIVER: "/usr/local/share/chromedriver-linux64",
-            JOURNAL_STREAM: "10:18594",
+            JOURNAL_STREAM: "10:14828",
             GITHUB_WORKFLOW: "Compare Bun and Node.js",
             _: "/home/runner/setup-pnpm/node_modules/.bin/pnpm",
             npm_package_private: "true",
@@ -9168,10 +9168,10 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             npm_config_registry: "https://registry.npmjs.org/",
             ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: "/opt/actionarchivecache",
             GOROOT_1_25_X64: "/opt/hostedtoolcache/go/1.25.14/x64",
-            GITHUB_RUN_ID: "47721335125",
+            GITHUB_RUN_ID: "49184272474",
             GITHUB_REF_TYPE: "branch",
             BOOTSTRAP_HASKELL_NONINTERACTIVE: "1",
-            GITHUB_WORKFLOW_SHA: "83ed2e96af10eae42ab9162ace8b32297a503b69",
+            GITHUB_WORKFLOW_SHA: "9e0d93e57fa01d35d49ec80418b752d0e2578e40",
             GOROOT_1_26_X64: "/opt/hostedtoolcache/go/1.26.11/x64",
             GITHUB_BASE_REF: "",
             ImageOS: "ubuntu26",
@@ -9184,12 +9184,12 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             PATH: "/home/runner/work/compare-bun-node/compare-bun-node/node_modules/.bin:/home/runner/setup-pnpm/node_m…",
             ANT_HOME: "/usr/share/ant",
             DOTNET_MULTILEVEL_LOOKUP: "0",
-            RUNNER_TRACKING_ID: "github_18d2a927-25be-49f8-8d6d-a9e85fbe13d5",
-            INVOCATION_ID: "f03b0c997b844a02a40633ac70c8c994",
+            RUNNER_TRACKING_ID: "github_62735298-5cbd-4dc3-b89b-5ceaf9357f4e",
+            INVOCATION_ID: "4dd81cc50ccf4cafa108f634baad06bf",
             RUNNER_TOOL_CACHE: "/opt/hostedtoolcache",
             NODE: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
             GITHUB_ACTION: "__run",
-            GITHUB_RUN_NUMBER: "212",
+            GITHUB_RUN_NUMBER: "213",
             GITHUB_TRIGGERING_ACTOR: "privatenumber",
             RUNNER_ARCH: "X64",
             XDG_RUNTIME_DIR: "/run/user/1001",
@@ -9197,7 +9197,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             npm_config_frozen_lockfile: "",
             LANG: "C.UTF-8",
             VCPKG_INSTALLATION_ROOT: "/usr/local/share/vcpkg",
-            RUNNER_NAME: "GitHub Actions 1000026581",
+            RUNNER_NAME: "GitHub Actions 1000026930",
             XDG_CONFIG_HOME: "/home/runner/.config",
             GITHUB_REF_NAME: "master",
             GITHUB_REPOSITORY: "privatenumber/compare-bun-node",
@@ -9219,7 +9219,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             GITHUB_JOB: "build",
             npm_package_author: "Hiroki Osame <hiroki.osame@gmail.com>",
             npm_package_dependencies_execa: "^7.1.1",
-            GITHUB_SHA: "83ed2e96af10eae42ab9162ace8b32297a503b69",
+            GITHUB_SHA: "9e0d93e57fa01d35d49ec80418b752d0e2578e40",
             GITHUB_RUN_ATTEMPT: "1",
             ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: "1",
             GITHUB_REF: "refs/heads/master",
@@ -9227,7 +9227,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             ANDROID_SDK_ROOT: "/usr/local/lib/android/sdk",
             npm_package_license: "MIT",
             npm_package_devDependencies_tsx: "^3.12.6",
-            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_ce44c08e-debf-42e3-b13b-74d43b937223",
             JAVA_HOME: "/usr/lib/jvm/temurin-25-jdk-amd64",
             PWD: "/home/runner/work/compare-bun-node/compare-bun-node",
             GITHUB_ACTOR_ID: "1075694",
@@ -9240,12 +9240,12 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             GITHUB_SERVER_URL: "https://github.com",
             GECKOWEBDRIVER: "/usr/local/share/gecko_driver",
             GHCUP_INSTALL_BASE_PREFIX: "/usr/local",
-            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_ce44c08e-debf-42e3-b13b-74d43b937223",
             EDGEWEBDRIVER: "/usr/local/share/edge_driver",
             npm_command: "run-script",
             PNPM_SCRIPT_SRC_DIR: "/home/runner/work/compare-bun-node/compare-bun-node",
             ANDROID_NDK: "/usr/local/lib/android/sdk/ndk/27.3.13750724",
-            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_ce44c08e-debf-42e3-b13b-74d43b937223",
             SGX_AESM_ADDR: "1",
             PSModulePath: "/root/.local/share/powershell/Modules:/usr/local/share/powershell/Modules:/opt/microsoft/powershell/…",
             CHROME_BIN: "/usr/bin/google-chrome",
@@ -9254,14 +9254,14 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             PNPM_HOME: "/home/runner/setup-pnpm/node_modules/.bin",
             npm_package_lint_staged____ts_js_: "lintroll --cache",
             ANDROID_NDK_HOME: "/usr/local/lib/android/sdk/ndk/27.3.13750724",
-            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_ce44c08e-debf-42e3-b13b-74d43b937223",
             INIT_CWD: "/home/runner/work/compare-bun-node/compare-bun-node"
         },
         title: "node",
         argv: [Circular: *23],
         execArgv: <ref *118> [],
-        pid: 2883,
-        ppid: 2354,
+        pid: 3095,
+        ppid: 2578,
         execPath: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
         debugPort: 9229,
         argv0: "node",
@@ -9309,9 +9309,9 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     moduleLoadList: [Circular: *48],
     nextTick: [Circular: *79],
     openStdin: [Circular: *69],
-    pid: 2883,
+    pid: 3095,
     platform: "linux",
-    ppid: 2354,
+    ppid: 2578,
     reallyExit: [Circular: *52],
     ref: [Circular: *61],
     release: [Circular: *47],
@@ -9362,7 +9362,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     arch: "x64",
     argv: <ref *17> [
         "/home/runner/.bun/bin/bun",
-        "/tmp/fs-fixture-1796602629017-1/process.mjs"
+        "/tmp/fs-fixture-1797207605540-1/process.mjs"
     ],
     argv0: "bun",
     assert: <ref *18> ƒ assert(length: 1) {},
@@ -9441,7 +9441,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
         dlopen: <ref *36> ƒ dlopen(length: 1) {},
         emitWarning: <ref *37> ƒ emitWarning(length: 1) {},
         env: <ref *38> {
-            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_ce44c08e-debf-42e3-b13b-74d43b937223",
             npm_package_devDependencies__types_node: "^18.15.11",
             DOTNET_NOLOGO: "1",
             USER: "runner",
@@ -9449,7 +9449,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             CI: "true",
             USE_BAZEL_FALLBACK_VERSION: "silent:",
             RUNNER_ENVIRONMENT: "github-hosted",
-            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_ce44c08e-debf-42e3-b13b-74d43b937223",
             PIPX_HOME: "/opt/pipx",
             npm_node_execpath: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
             SHLVL: "1",
@@ -9470,8 +9470,8 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             POWERSHELL_DISTRIBUTION_CHANNEL: "GitHub-Actions-Linux",
             AZURE_EXTENSION_DIR: "/opt/az/azcliextensions",
             GITHUB_HEAD_REF: "",
-            SYSTEMD_EXEC_PID: "1968",
-            ACTIONS_ORCHESTRATION_ID: "0d24a619-c8d9-88ae-a035-c3e14636e641.build.__default",
+            SYSTEMD_EXEC_PID: "2156",
+            ACTIONS_ORCHESTRATION_ID: "0f0df4b1-b905-8da5-8dd0-f602a6bf3fae.build.__default",
             GITHUB_GRAPHQL_URL: "https://api.github.com/graphql",
             JAVA_HOME_25_X64: "/usr/lib/jvm/temurin-25-jdk-amd64",
             NVM_DIR: "/home/runner/.nvm",
@@ -9482,11 +9482,11 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             LOGNAME: "runner",
             RUNNER_OS: "Linux",
             GITHUB_API_URL: "https://api.github.com",
-            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_ce44c08e-debf-42e3-b13b-74d43b937223",
             SWIFT_PATH: "/usr/share/swift/usr/bin",
             npm_package_devDependencies_lintroll: "^1.10.0",
             CHROMEWEBDRIVER: "/usr/local/share/chromedriver-linux64",
-            JOURNAL_STREAM: "10:18594",
+            JOURNAL_STREAM: "10:14828",
             GITHUB_WORKFLOW: "Compare Bun and Node.js",
             _: "/home/runner/setup-pnpm/node_modules/.bin/pnpm",
             npm_package_private: "true",
@@ -9495,10 +9495,10 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             npm_config_registry: "https://registry.npmjs.org/",
             ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: "/opt/actionarchivecache",
             GOROOT_1_25_X64: "/opt/hostedtoolcache/go/1.25.14/x64",
-            GITHUB_RUN_ID: "47721335125",
+            GITHUB_RUN_ID: "49184272474",
             GITHUB_REF_TYPE: "branch",
             BOOTSTRAP_HASKELL_NONINTERACTIVE: "1",
-            GITHUB_WORKFLOW_SHA: "83ed2e96af10eae42ab9162ace8b32297a503b69",
+            GITHUB_WORKFLOW_SHA: "9e0d93e57fa01d35d49ec80418b752d0e2578e40",
             GOROOT_1_26_X64: "/opt/hostedtoolcache/go/1.26.11/x64",
             GITHUB_BASE_REF: "",
             ImageOS: "ubuntu26",
@@ -9511,12 +9511,12 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             PATH: "/home/runner/work/compare-bun-node/compare-bun-node/node_modules/.bin:/home/runner/setup-pnpm/node_m…",
             ANT_HOME: "/usr/share/ant",
             DOTNET_MULTILEVEL_LOOKUP: "0",
-            RUNNER_TRACKING_ID: "github_18d2a927-25be-49f8-8d6d-a9e85fbe13d5",
-            INVOCATION_ID: "f03b0c997b844a02a40633ac70c8c994",
+            RUNNER_TRACKING_ID: "github_62735298-5cbd-4dc3-b89b-5ceaf9357f4e",
+            INVOCATION_ID: "4dd81cc50ccf4cafa108f634baad06bf",
             RUNNER_TOOL_CACHE: "/opt/hostedtoolcache",
             NODE: "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
             GITHUB_ACTION: "__run",
-            GITHUB_RUN_NUMBER: "212",
+            GITHUB_RUN_NUMBER: "213",
             GITHUB_TRIGGERING_ACTOR: "privatenumber",
             RUNNER_ARCH: "X64",
             XDG_RUNTIME_DIR: "/run/user/1001",
@@ -9524,7 +9524,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             npm_config_frozen_lockfile: "",
             LANG: "C.UTF-8",
             VCPKG_INSTALLATION_ROOT: "/usr/local/share/vcpkg",
-            RUNNER_NAME: "GitHub Actions 1000026581",
+            RUNNER_NAME: "GitHub Actions 1000026930",
             XDG_CONFIG_HOME: "/home/runner/.config",
             GITHUB_REF_NAME: "master",
             GITHUB_REPOSITORY: "privatenumber/compare-bun-node",
@@ -9546,7 +9546,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             GITHUB_JOB: "build",
             npm_package_author: "Hiroki Osame <hiroki.osame@gmail.com>",
             npm_package_dependencies_execa: "^7.1.1",
-            GITHUB_SHA: "83ed2e96af10eae42ab9162ace8b32297a503b69",
+            GITHUB_SHA: "9e0d93e57fa01d35d49ec80418b752d0e2578e40",
             GITHUB_RUN_ATTEMPT: "1",
             ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: "1",
             GITHUB_REF: "refs/heads/master",
@@ -9554,7 +9554,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             ANDROID_SDK_ROOT: "/usr/local/lib/android/sdk",
             npm_package_license: "MIT",
             npm_package_devDependencies_tsx: "^3.12.6",
-            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_ce44c08e-debf-42e3-b13b-74d43b937223",
             JAVA_HOME: "/usr/lib/jvm/temurin-25-jdk-amd64",
             PWD: "/home/runner/work/compare-bun-node/compare-bun-node",
             GITHUB_ACTOR_ID: "1075694",
@@ -9567,12 +9567,12 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             GITHUB_SERVER_URL: "https://github.com",
             GECKOWEBDRIVER: "/usr/local/share/gecko_driver",
             GHCUP_INSTALL_BASE_PREFIX: "/usr/local",
-            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_ce44c08e-debf-42e3-b13b-74d43b937223",
             EDGEWEBDRIVER: "/usr/local/share/edge_driver",
             npm_command: "run-script",
             PNPM_SCRIPT_SRC_DIR: "/home/runner/work/compare-bun-node/compare-bun-node",
             ANDROID_NDK: "/usr/local/lib/android/sdk/ndk/27.3.13750724",
-            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_ce44c08e-debf-42e3-b13b-74d43b937223",
             SGX_AESM_ADDR: "1",
             PSModulePath: "/root/.local/share/powershell/Modules:/usr/local/share/powershell/Modules:/opt/microsoft/powershell/…",
             CHROME_BIN: "/usr/bin/google-chrome",
@@ -9581,7 +9581,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             PNPM_HOME: "/home/runner/setup-pnpm/node_modules/.bin",
             npm_package_lint_staged____ts_js_: "lintroll --cache",
             ANDROID_NDK_HOME: "/usr/local/lib/android/sdk/ndk/27.3.13750724",
-            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_30e3d8e7-2b8c-4a1a-8313-7c2b6c429c1e",
+            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_ce44c08e-debf-42e3-b13b-74d43b937223",
             INIT_CWD: "/home/runner/work/compare-bun-node/compare-bun-node"
         },
         execArgv: <ref *39> [],
@@ -9620,14 +9620,14 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
         moduleLoadList: <ref *51> [],
         nextTick: <ref *52> ƒ nextTick(length: 1) {},
         openStdin: <ref *53> ƒ openStdin(length: 0) {},
-        pid: 2885,
+        pid: 3097,
         platform: "linux",
-        [get/set] ppid: 2354,
+        [get/set] ppid: 2578,
         reallyExit: <ref *54> ƒ reallyExit(length: 1) {},
         ref: <ref *55> ƒ ref(length: 1) {},
         release: <ref *56> {
             name: "node",
-            sourceUrl: "https://github.com/oven-sh/bun/releases/download/bun-v1.4.6/bun-linux-x64.zip",
+            sourceUrl: "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64.zip",
             headersUrl: "https://nodejs.org/download/release/v26.12.1/node-v26.12.1-headers.tar.gz"
         },
         report: <ref *57> {
@@ -9642,7 +9642,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             writeReport: ƒ writeReport(length: 1) {}
         },
         resourceUsage: <ref *60> ƒ resourceUsage(length: 0) {},
-        revision: "b4928cbc25057180b02c94720de2bb0a50edcdf2",
+        revision: "0def272d71032deb17a2794a5daba81e24515451",
         send: undefined,
         setSourceMapsEnabled: <ref *61> ƒ setSourceMapsEnabled(length: 1) {},
         setUncaughtExceptionCaptureCallback: <ref *62> ƒ setUncaughtExceptionCaptureCallback(length: 1) {},
@@ -9683,9 +9683,12 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             _isStdio: true,
             _handle: {
                 fd: 2,
-                setBlocking: ƒ setBlocking(length: 1) {}
+                setBlocking: ƒ setBlocking(length: 1) {},
+                ref: ƒ ref(length: 0) {},
+                unref: ƒ unref(length: 0) {},
+                hasRef: ƒ hasRef(length: 0) {}
             },
-            Symbol(kFs): <ref *74> {
+            Symbol(kFs): <ref *77> {
                 appendFile: ƒ appendFile(length: 4) {},
                 appendFileSync: ƒ appendFileSync(length: 3) {},
                 access: ƒ access(length: 3) {},
@@ -9791,7 +9794,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
                 R_OK: 4,
                 W_OK: 2,
                 X_OK: 1,
-                constants: <ref *171> [Object: null prototype] {
+                constants: <ref *174> [Object: null prototype] {
                     UV_FS_SYMLINK_DIR: 1,
                     UV_FS_SYMLINK_JUNCTION: 2,
                     O_RDONLY: 0,
@@ -9853,11 +9856,11 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
                 },
                 Dir: class Dir {},
                 Stats: ƒ Stats(length: 0) {},
-                [get/set] ReadStream: <ref *174> ƒ ReadStream(length: 2) {},
-                WriteStream: <ref *175> ƒ WriteStream(length: 2) {},
-                [get/set] FileReadStream: [Circular: *174],
+                [get/set] ReadStream: <ref *177> ƒ ReadStream(length: 2) {},
+                WriteStream: <ref *178> ƒ WriteStream(length: 2) {},
+                [get/set] FileReadStream: [Circular: *177],
                 [get/set] Utf8Stream: class Utf8Stream extends EventEmitter {},
-                [get/set] FileWriteStream: [Circular: *175],
+                [get/set] FileWriteStream: [Circular: *178],
                 [get/set] promises: {
                     access: async ƒ access(length: 3) {},
                     appendFile: async ƒ appendFile(length: 1) {},
@@ -9902,7 +9905,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
                     rmdir: async ƒ rmdir(length: 2) {},
                     writev: async ƒ writev(length: 3) {},
                     readv: async ƒ readv(length: 3) {},
-                    constants: [Circular: *171],
+                    constants: [Circular: *174],
                     watch: ƒ watch(length: 1) {},
                     opendir: async ƒ opendir(length: 2) {}
                 }
@@ -9913,7 +9916,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             Symbol(kCapture): false,
             Symbol(Symbol.asyncIterator): ƒ (length: 0) {}
         },
-        stdin: <ref *225> ReadStream {
+        stdin: <ref *228> ReadStream {
             fd: 0,
             start: undefined,
             end: Infinity,
@@ -9942,8 +9945,8 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             },
             _maxListeners: undefined,
             _eventsCount: 5,
-            on: <ref *236> ƒ (length: 2) {},
-            addListener: [Circular: *236],
+            on: <ref *239> ƒ (length: 2) {},
+            addListener: [Circular: *239],
             _destroy: ƒ (length: 2) {},
             ref: ƒ (length: 0) {},
             unref: ƒ (length: 0) {},
@@ -9951,11 +9954,11 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             resume: ƒ (length: 0) {},
             read: ƒ (length: 1) {},
             _read: ƒ triggerRead(length: 1) {},
-            Symbol(kFs): [Circular: *74],
+            Symbol(kFs): [Circular: *77],
             Symbol(shapeMode): true,
             Symbol(kCapture): false
         },
-        stdout: <ref *244> WriteStream {
+        stdout: <ref *247> WriteStream {
             fd: 1,
             _writev: undefined,
             flush: false,
@@ -9992,9 +9995,12 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             _isStdio: true,
             _handle: {
                 fd: 1,
-                setBlocking: ƒ setBlocking(length: 1) {}
+                setBlocking: ƒ setBlocking(length: 1) {},
+                ref: ƒ ref(length: 0) {},
+                unref: ƒ unref(length: 0) {},
+                hasRef: ƒ hasRef(length: 0) {}
             },
-            Symbol(kFs): [Circular: *74],
+            Symbol(kFs): [Circular: *77],
             Symbol(kIsPerformingIO): false,
             Symbol(kWriteStreamFastPath): FileSink {},
             Symbol(shapeMode): true,
@@ -10002,25 +10008,25 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             Symbol(Symbol.asyncIterator): ƒ (length: 0) {}
         },
         [get/set] title: "bun",
-        umask: <ref *253> ƒ umask(length: 1) {},
-        unref: <ref *254> ƒ unref(length: 1) {},
-        uptime: <ref *255> ƒ uptime(length: 1) {},
+        umask: <ref *259> ƒ umask(length: 1) {},
+        unref: <ref *260> ƒ unref(length: 1) {},
+        uptime: <ref *261> ƒ uptime(length: 1) {},
         version: "v26.12.1",
-        versions: <ref *256> {
+        versions: <ref *262> {
             node: "26.12.1",
-            bun: "1.4.6",
-            boringssl: "fe703e9faa3bfd22b04eb192066856557b7e015c",
+            bun: "1.5.0",
+            boringssl: "3b0ec9f1c48faf732ff266a876053a503da3cb2d",
             openssl: "1.1.0",
             llhttp: "9.4.2",
-            mimalloc: "5945551d9ea1e3c83dbf5b198b00a3ec51aee395",
-            uwebsockets: "b4928cbc25057180b02c94720de2bb0a50edcdf2",
-            webkit: "2a55c6971f2840c02bf3b2f1e113869832cae705",
+            mimalloc: "3.6.0",
+            uwebsockets: "0def272d71032deb17a2794a5daba81e24515451",
+            webkit: "e565ef9f42b3b687fec9a9d90b7b2a758714e6f4",
             zig: "04e7f6ac1e009525bc00934f20199c68f04e0a24",
             zlib: "1.3.2.1-motley",
             tinycc: "05f0fafaa3be31e31d7b4b5c17dc60f62c991171",
             lolhtml: "725ce499aa9b71e38b7a2d0a9fbb6d7294a4079e",
             ares: "1.34.9",
-            usockets: "b4928cbc25057180b02c94720de2bb0a50edcdf2",
+            usockets: "0def272d71032deb17a2794a5daba81e24515451",
             zstd: "1.5.7",
             v8: "14.6.202.34-node.40",
             uv: "1.48.0",
@@ -10028,20 +10034,20 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
             icu: "79.1",
             unicode: "18.0",
             sqlite: "3.54.1",
-            typescript: "7.0.2",
+            typescript: "7.1.1-rc",
             modules: "147"
         },
-        getegid: <ref *257> ƒ getegid(length: 0) {},
-        geteuid: <ref *258> ƒ geteuid(length: 0) {},
-        getgid: <ref *259> ƒ getgid(length: 0) {},
-        getgroups: <ref *260> ƒ getgroups(length: 0) {},
-        getuid: <ref *261> ƒ getuid(length: 0) {},
-        setegid: <ref *262> ƒ setegid(length: 1) {},
-        seteuid: <ref *263> ƒ seteuid(length: 1) {},
-        setgid: <ref *264> ƒ setgid(length: 1) {},
-        setgroups: <ref *265> ƒ setgroups(length: 1) {},
-        initgroups: <ref *266> ƒ initgroups(length: 2) {},
-        setuid: <ref *267> ƒ setuid(length: 1) {},
+        getegid: <ref *263> ƒ getegid(length: 0) {},
+        geteuid: <ref *264> ƒ geteuid(length: 0) {},
+        getgid: <ref *265> ƒ getgid(length: 0) {},
+        getgroups: <ref *266> ƒ getgroups(length: 0) {},
+        getuid: <ref *267> ƒ getuid(length: 0) {},
+        setegid: <ref *268> ƒ setegid(length: 1) {},
+        seteuid: <ref *269> ƒ seteuid(length: 1) {},
+        setgid: <ref *270> ƒ setgid(length: 1) {},
+        setgroups: <ref *271> ƒ setgroups(length: 1) {},
+        initgroups: <ref *272> ƒ initgroups(length: 2) {},
+        setuid: <ref *273> ƒ setuid(length: 1) {},
         _exiting: false,
         _debugEnd: [Circular: *2],
         _debugProcess: [Circular: *3],
@@ -10065,14 +10071,14 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     getActiveResourcesInfo: [Circular: *43],
     getBuiltinModule: [Circular: *44],
     getMaxListeners: ƒ bound getMaxListeners(length: 0) {},
-    getegid: [Circular: *257],
-    geteuid: [Circular: *258],
-    getgid: [Circular: *259],
-    getgroups: [Circular: *260],
-    getuid: [Circular: *261],
+    getegid: [Circular: *263],
+    geteuid: [Circular: *264],
+    getgid: [Circular: *265],
+    getgroups: [Circular: *266],
+    getuid: [Circular: *267],
     hasUncaughtExceptionCaptureCallback: [Circular: *45],
     hrtime: [Circular: *46],
-    initgroups: [Circular: *266],
+    initgroups: [Circular: *272],
     isBun: true,
     kill: [Circular: *48],
     listenerCount: ƒ bound listenerCount(length: 1) {},
@@ -10086,9 +10092,9 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     on: ƒ bound on(length: 2) {},
     once: ƒ bound once(length: 2) {},
     openStdin: [Circular: *53],
-    pid: 2885,
+    pid: 3097,
     platform: "linux",
-    ppid: 2354,
+    ppid: 2578,
     prependListener: ƒ bound prependListener(length: 2) {},
     prependOnceListener: ƒ bound prependOnceListener(length: 2) {},
     rawListeners: ƒ bound rawListeners(length: 1) {},
@@ -10099,26 +10105,26 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     removeListener: ƒ bound removeListener(length: 2) {},
     report: [Circular: *57],
     resourceUsage: [Circular: *60],
-    revision: "b4928cbc25057180b02c94720de2bb0a50edcdf2",
+    revision: "0def272d71032deb17a2794a5daba81e24515451",
     send: undefined,
     setMaxListeners: ƒ bound setMaxListeners(length: 1) {},
     setSourceMapsEnabled: [Circular: *61],
     setUncaughtExceptionCaptureCallback: [Circular: *62],
-    setegid: [Circular: *262],
-    seteuid: [Circular: *263],
-    setgid: [Circular: *264],
-    setgroups: [Circular: *265],
-    setuid: [Circular: *267],
+    setegid: [Circular: *268],
+    seteuid: [Circular: *269],
+    setgid: [Circular: *270],
+    setgroups: [Circular: *271],
+    setuid: [Circular: *273],
     stderr: [Circular: *63],
-    stdin: [Circular: *225],
-    stdout: [Circular: *244],
+    stdin: [Circular: *228],
+    stdout: [Circular: *247],
     threadCpuUsage: [Circular: *35],
     title: "bun",
-    umask: [Circular: *253],
-    unref: [Circular: *254],
-    uptime: [Circular: *255],
+    umask: [Circular: *259],
+    unref: [Circular: *260],
+    uptime: [Circular: *261],
     version: "v26.12.1",
-    versions: [Circular: *256]
+    versions: [Circular: *262]
 }
 ```
 
@@ -10151,7 +10157,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     ucs2: [Circular: *4],
     version: "2.1.0"
 }
-(node:2899) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(node:3108) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
@@ -11140,7 +11146,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     transferableAbortSignal: [Circular: *80],
     types: [Circular: *82]
 }
-(node:3021) [DEP0025] DeprecationWarning: sys is deprecated. Use `node:util` instead.
+(node:3235) [DEP0025] DeprecationWarning: sys is deprecated. Use `node:util` instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
@@ -13272,7 +13278,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
         WASI: [Circular: *2]
     }
 }
-(node:3164) ExperimentalWarning: WASI is an experimental feature and might change at any time
+(node:3380) ExperimentalWarning: WASI is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
 ```
 
@@ -14126,7 +14132,7 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
     toString: [Circular: *33],
     types: [Circular: *36]
 }
-(node:3197) ExperimentalWarning: FFI is an experimental feature and might change at any time
+(node:3410) ExperimentalWarning: FFI is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
 ```
 
@@ -14136,9 +14142,9 @@ _Last updated on <!-- lastUpdated:start -->Dec 7, 2026 with Bun 1.4.6 Node.js v2
 2 | 			import * as all from 'node:ffi';
                             ^
 error: Could not resolve: "node:ffi". Maybe you need to "bun install"?
-    at /tmp/fs-fixture-1796602629017-1/node:ffi.mjs:2:25
+    at /tmp/fs-fixture-1797207605540-1/node:ffi.mjs:2:25
 
-Bun v1.4.6-canary.1+b4928cbc2 (Linux x64)
+Bun v1.5.0-canary.1+0def272d7 (Linux x64)
 ```
 
 </td></tr></table>
@@ -14173,9 +14179,9 @@ Bun v1.4.6-canary.1+b4928cbc2 (Linux x64)
 2 | 			import * as all from 'node:sea';
                             ^
 error: Could not resolve: "node:sea". Maybe you need to "bun install"?
-    at /tmp/fs-fixture-1796602629017-1/node:sea.mjs:2:25
+    at /tmp/fs-fixture-1797207605540-1/node:sea.mjs:2:25
 
-Bun v1.4.6-canary.1+b4928cbc2 (Linux x64)
+Bun v1.5.0-canary.1+0def272d7 (Linux x64)
 ```
 
 </td></tr></table>
@@ -14507,9 +14513,9 @@ Bun v1.4.6-canary.1+b4928cbc2 (Linux x64)
 2 | 			import * as all from 'node:test/reporters';
                             ^
 error: Could not resolve: "node:test/reporters". Maybe you need to "bun install"?
-    at /tmp/fs-fixture-1796602629017-1/node:test_reporters.mjs:2:25
+    at /tmp/fs-fixture-1797207605540-1/node:test_reporters.mjs:2:25
 
-Bun v1.4.6-canary.1+b4928cbc2 (Linux x64)
+Bun v1.5.0-canary.1+0def272d7 (Linux x64)
 ```
 
 </td></tr></table>
